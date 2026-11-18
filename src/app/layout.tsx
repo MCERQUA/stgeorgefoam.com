@@ -1,21 +1,28 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, Work_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { SITE } from "@/lib/site";
 
-const display = Space_Grotesk({
-  subsets: ["latin"],
+const display = localFont({
+  src: [
+    { path: "./fonts/SpaceGrotesk-variable.woff2", weight: "500", style: "normal" },
+    { path: "./fonts/SpaceGrotesk-variable.woff2", weight: "600", style: "normal" },
+    { path: "./fonts/SpaceGrotesk-variable.woff2", weight: "700", style: "normal" },
+  ],
   variable: "--font-display",
-  weight: ["500", "600", "700"],
   display: "swap",
 });
 
-const sans = Work_Sans({
-  subsets: ["latin"],
+const sans = localFont({
+  src: [
+    { path: "./fonts/WorkSans-variable.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/WorkSans-variable.woff2", weight: "500", style: "normal" },
+    { path: "./fonts/WorkSans-variable.woff2", weight: "600", style: "normal" },
+    { path: "./fonts/WorkSans-variable.woff2", weight: "700", style: "normal" },
+  ],
   variable: "--font-sans",
-  weight: ["400", "500", "600", "700"],
   display: "swap",
 });
 

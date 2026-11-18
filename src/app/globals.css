@@ -3,8 +3,8 @@
 @tailwind utilities;
 
 :root {
-  --font-display: "Space Grotesk", system-ui, sans-serif;
-  --font-sans: "Work Sans", system-ui, sans-serif;
+  --font-display: "display", system-ui, sans-serif;
+  --font-sans: "sans", system-ui, sans-serif;
 }
 
 @layer base {
