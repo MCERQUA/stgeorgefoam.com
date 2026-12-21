@@ -1,8 +1,8 @@
 "use client";
 
 import { useState, useEffect } from "react";
-import { CheckCircle2, Loader2, AlertCircle, ArrowRight, ArrowLeft, Phone } from "lucide-react";
-import { SITE, SERVICE_AREAS } from "@/lib/site";
+import { CheckCircle2, Loader2, AlertCircle, ArrowRight, ArrowLeft } from "lucide-react";
+import { SERVICE_AREAS } from "@/lib/site";
 import { SERVICES } from "@/lib/services";
 
 const AREAS = ["Attic / Roof Deck", "Exterior Walls", "Crawl Space", "Garage / Shop", "Commercial / Metal Building", "Spray Foam Removal / Correction", "Not sure — need advice"];
@@ -93,11 +93,8 @@ export function QuoteForm() {
         <h3 className="mt-6 text-2xl font-bold text-ink">Quote request received</h3>
         <p className="mx-auto mt-3 max-w-md text-slatey">
           Thanks! We&apos;ll reach out shortly to schedule your free home assessment and put
-          together a clear quote. Need us sooner? Give us a call.
+          together a clear quote.
         </p>
-        <a href={SITE.phoneHref} className="btn-primary mt-7">
-          <Phone className="h-4 w-4" /> {SITE.phone}
-        </a>
       </div>
     );
   }
@@ -237,7 +234,7 @@ export function QuoteForm() {
       {status === "error" && (
         <div className="mt-5 flex items-start gap-2 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">
           <AlertCircle className="h-5 w-5 flex-shrink-0" />
-          <span>Something went wrong submitting your request. Please call us at {SITE.phone} and we&apos;ll help right away.</span>
+          <span>Something went wrong submitting your request. Please try again.</span>
         </div>
       )}
 

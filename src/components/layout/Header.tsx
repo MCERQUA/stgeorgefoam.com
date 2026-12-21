@@ -2,8 +2,8 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import { Phone, Menu, X, ChevronDown, SprayCan } from "lucide-react";
-import { SITE, MAIN_NAV } from "@/lib/site";
+import { Menu, X, ChevronDown, SprayCan } from "lucide-react";
+import { MAIN_NAV } from "@/lib/site";
 import { SERVICES } from "@/lib/services";
 import { cn } from "@/lib/utils";
 
@@ -80,10 +80,6 @@ export function Header() {
         </nav>
 
         <div className="hidden lg:flex items-center gap-4">
-          <a href={SITE.phoneHref} className="flex items-center gap-2 text-sm font-semibold text-ink">
-            <Phone className="h-4 w-4 text-copper-700" />
-            {SITE.phone}
-          </a>
           <Link href="/quote" className="btn-primary !py-2.5 !px-5">
             Free Quote
           </Link>
@@ -126,9 +122,6 @@ export function Header() {
                 {n.label}
               </Link>
             ))}
-            <a href={SITE.phoneHref} className="mt-3 flex items-center gap-2 font-semibold text-ink">
-              <Phone className="h-4 w-4 text-copper-700" /> {SITE.phone}
-            </a>
             <Link href="/quote" onClick={() => setOpen(false)} className="btn-primary mt-3">
               Free Quote
             </Link>

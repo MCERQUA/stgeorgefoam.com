@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { ArrowRight, Phone, CheckCircle2, Users, TrendingUp } from "lucide-react";
+import { ArrowRight, CheckCircle2, Users, TrendingUp } from "lucide-react";
 import { SERVICES, getService } from "@/lib/services";
 import { SITE, SERVICE_AREAS, SECONDARY_AREAS } from "@/lib/site";
 import { Section, SectionHeading } from "@/components/ui/Section";
@@ -48,7 +48,7 @@ export default async function ServicePage({ params }: PageProps) {
     "@context": "https://schema.org",
     "@type": "Service",
     serviceType: s.title,
-    provider: { "@type": "HomeAndConstructionBusiness", name: SITE.name, telephone: "+1-844-967-5247" },
+    provider: { "@type": "HomeAndConstructionBusiness", name: SITE.name },
     areaServed: allAreas,
     description: s.metaDescription,
   };
@@ -78,7 +78,6 @@ export default async function ServicePage({ params }: PageProps) {
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-slatey">{s.summary}</p>
             <div className="mt-8 flex flex-col gap-4 sm:flex-row">
               <Link href="/quote" className="btn-primary">Get a Free Quote <ArrowRight className="h-4 w-4" /></Link>
-              <a href={SITE.phoneHref} className="btn-outline"><Phone className="h-4 w-4 text-copper-700" /> {SITE.phone}</a>
             </div>
           </Reveal>
           <Reveal delay={0.12}>

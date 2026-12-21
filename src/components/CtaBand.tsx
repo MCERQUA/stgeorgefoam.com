@@ -1,6 +1,5 @@
 import Link from "next/link";
-import { Phone, ArrowRight } from "lucide-react";
-import { SITE } from "@/lib/site";
+import { ArrowRight } from "lucide-react";
 import { Reveal } from "./ui/Reveal";
 
 export function CtaBand({
@@ -26,9 +25,6 @@ export function CtaBand({
                 <Link href="/quote" className="btn-primary w-full sm:w-auto" style={{ background: "white", color: "#2A211B" }}>
                   Get My Free Quote <ArrowRight className="h-4 w-4" />
                 </Link>
-                <a href={SITE.phoneHref} className="btn-ghost-light w-full sm:w-auto">
-                  <Phone className="h-4 w-4" /> {SITE.phone}
-                </a>
               </div>
             </div>
           </div>

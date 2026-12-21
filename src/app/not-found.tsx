@@ -1,6 +1,5 @@
 import Link from "next/link";
-import { Home, Phone } from "lucide-react";
-import { SITE } from "@/lib/site";
+import { Home } from "lucide-react";
 
 export default function NotFound() {
   return (
@@ -14,7 +13,6 @@ export default function NotFound() {
         </p>
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <Link href="/" className="btn-primary"><Home className="h-4 w-4" /> Back home</Link>
-          <a href={SITE.phoneHref} className="btn-outline"><Phone className="h-4 w-4 text-copper-700" /> {SITE.phone}</a>
         </div>
       </div>
     </section>

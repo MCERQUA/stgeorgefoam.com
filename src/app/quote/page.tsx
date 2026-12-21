@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { Phone, Clock, Award, Sun, ShieldCheck } from "lucide-react";
-import { SITE } from "@/lib/site";
+import { Clock, Award, Sun, ShieldCheck } from "lucide-react";
 import { QuoteForm } from "@/components/forms/QuoteForm";
 import { Reveal } from "@/components/ui/Reveal";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -9,7 +8,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 export const metadata: Metadata = {
   title: "Get a Free Spray Foam Insulation Quote in St. George, UT",
   description:
-    "Request a free, no-obligation spray foam insulation quote for your St. George, Washington City, or Washington County home. Tell us about your project and we'll build a clear quote. 844-967-5247.",
+    "Request a free, no-obligation spray foam insulation quote for your St. George, Washington City, or Washington County home. Tell us about your project and we'll build a clear quote.",
   alternates: { canonical: "/quote" },
 };
 
@@ -37,14 +36,6 @@ export default function QuotePage() {
               will put together a clear quote — built for St. George&apos;s real desert heat at
               2,860 feet.
             </p>
-
-            <a href={SITE.phoneHref} className="mt-8 flex items-center gap-3 rounded-2xl border border-stone-200 bg-white px-5 py-4 shadow-card">
-              <span className="grid h-11 w-11 place-items-center rounded-xl bg-copper-700 text-white"><Phone className="h-5 w-5" /></span>
-              <span>
-                <span className="block text-xs uppercase tracking-wider text-slatey/70">Prefer to talk?</span>
-                <span className="block text-lg font-bold text-ink">{SITE.phone}</span>
-              </span>
-            </a>
 
             <div className="mt-8 grid gap-4 sm:grid-cols-2">
               {TRUST.map((t) => (

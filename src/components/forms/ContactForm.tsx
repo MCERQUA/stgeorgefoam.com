@@ -2,7 +2,6 @@
 
 import { useState, useEffect } from "react";
 import { CheckCircle2, Loader2, AlertCircle, Send } from "lucide-react";
-import { SITE } from "@/lib/site";
 
 type FormData = { name: string; email: string; phone: string; service: string; message: string };
 const initial: FormData = { name: "", email: "", phone: "", service: "", message: "" };
@@ -61,8 +60,7 @@ export function ContactForm() {
         </div>
         <h3 className="mt-6 text-2xl font-bold text-ink">Message received</h3>
         <p className="mx-auto mt-3 max-w-md text-slatey">
-          Thanks for reaching out — we&apos;ll get back to you shortly. For anything urgent, call
-          us directly at {SITE.phone}.
+          Thanks for reaching out — we&apos;ll get back to you shortly.
         </p>
       </div>
     );
@@ -114,7 +112,7 @@ export function ContactForm() {
       {status === "error" && (
         <div className="mt-5 flex items-start gap-2 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">
           <AlertCircle className="h-5 w-5 flex-shrink-0" />
-          <span>Something went wrong sending your message. Please call us at {SITE.phone}.</span>
+          <span>Something went wrong sending your message. Please try again.</span>
         </div>
       )}
 

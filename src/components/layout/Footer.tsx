@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Phone, Mail, SprayCan, ArrowUpRight, MapPin } from "lucide-react";
+import { SprayCan, ArrowUpRight, MapPin } from "lucide-react";
 import { SITE, SERVICE_AREAS } from "@/lib/site";
 import { SERVICES } from "@/lib/services";
 
@@ -25,12 +25,6 @@ export function Footer() {
               prior work. Not a general insulation shop — spray foam is the only thing we do.
             </p>
             <div className="mt-6 space-y-2.5">
-              <a href={SITE.phoneHref} className="flex items-center gap-2.5 text-sm font-semibold text-white">
-                <Phone className="h-4 w-4 text-copper-600" /> {SITE.phone}
-              </a>
-              <a href={`mailto:${SITE.email}`} className="flex items-center gap-2.5 text-sm text-white/70 hover:text-white transition-colors">
-                <Mail className="h-4 w-4 text-copper-600" /> {SITE.email}
-              </a>
               <p className="flex items-center gap-2.5 text-sm text-white/70">
                 <MapPin className="h-4 w-4 text-copper-600" /> Serving St. George &amp; Washington County, Utah
               </p>

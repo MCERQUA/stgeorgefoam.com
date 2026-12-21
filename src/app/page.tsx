@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import {
-  ArrowRight, Phone, Sun, CheckCircle2, Star, ShieldCheck, Gauge,
+  ArrowRight, Sun, CheckCircle2, Star, ShieldCheck, Gauge,
   ClipboardCheck, Wrench, BadgeCheck, MapPin,
 } from "lucide-react";
 import { SITE, STATS, SERVICE_AREAS } from "@/lib/site";
@@ -55,7 +55,7 @@ export default function HomePage() {
     "@context": "https://schema.org",
     "@type": "Service",
     serviceType: "Spray Foam Insulation Contractor",
-    provider: { "@type": "HomeAndConstructionBusiness", name: SITE.name, telephone: "+1-844-967-5247" },
+    provider: { "@type": "HomeAndConstructionBusiness", name: SITE.name },
     areaServed: "St. George, UT and Washington County",
     description:
       "Residential and commercial spray foam insulation in St. George, Utah — open-cell and closed-cell foam for attics, roof decks, walls, crawl spaces, garages, shops, and metal buildings, plus spray foam removal and correction for improperly installed prior jobs, built for a genuine hot-desert IECC Zone 3B climate.",
@@ -90,9 +90,6 @@ export default function HomePage() {
               <Link href="/quote" className="btn-primary bg-white !text-charcoal hover:!bg-sand" style={{ background: "white", color: "#2A211B" }}>
                 Get a Free Insulation Quote <ArrowRight className="h-4 w-4" />
               </Link>
-              <a href={SITE.phoneHref} className="btn-ghost-light">
-                <Phone className="h-4 w-4" /> {SITE.phone}
-              </a>
             </div>
             <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-white/80">
               <span className="flex items-center gap-2"><CheckCircle2 className="h-4 w-4 text-copper-600" /> Free assessments</span>

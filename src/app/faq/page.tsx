@@ -41,7 +41,7 @@ export default function FaqPage() {
           <p className="mt-5 text-lg leading-relaxed text-slatey">
             {allItems.length} of the questions we hear most — on cost, cooling-load reduction,
             residential vs. commercial scope, and installing spray foam in Washington
-            County&apos;s hot desert climate. Don&apos;t see yours? Call us at 844-967-5247.
+            County&apos;s hot desert climate. Don&apos;t see yours? Reach out through our contact page.
           </p>
         </div>
       </section>

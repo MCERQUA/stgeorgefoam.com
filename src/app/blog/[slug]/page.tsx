@@ -139,7 +139,6 @@ export default async function BlogPostPage({ params }: PageProps) {
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <Link href="/quote" className="btn-primary">Get a Free Quote <ArrowRight className="h-4 w-4" /></Link>
-              <a href={SITE.phoneHref} className="btn-outline">{SITE.phone}</a>
             </div>
           </div>
         </div>

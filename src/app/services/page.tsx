@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Phone } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { SERVICES } from "@/lib/services";
-import { SITE } from "@/lib/site";
 import { Section } from "@/components/ui/Section";
 import { Reveal } from "@/components/ui/Reveal";
 import { ServiceIcon } from "@/components/ServiceIcon";
@@ -39,7 +38,6 @@ export default function ServicesIndexPage() {
             </p>
             <div className="mt-8 flex flex-col gap-4 sm:flex-row">
               <Link href="/quote" className="btn-primary">Get a Free Quote <ArrowRight className="h-4 w-4" /></Link>
-              <a href={SITE.phoneHref} className="btn-outline"><Phone className="h-4 w-4 text-copper-700" /> {SITE.phone}</a>
             </div>
           </Reveal>
         </div>

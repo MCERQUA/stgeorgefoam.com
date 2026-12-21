@@ -68,8 +68,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     name: SITE.name,
     image: `${SITE.url}/images/hero-insulation.jpg`,
     url: SITE.url,
-    telephone: "+1-844-967-5247",
-    email: SITE.email,
     description: SITE.description,
     priceRange: "$$",
     areaServed: [

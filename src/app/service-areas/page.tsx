@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { ArrowRight, Phone, MapPin, CheckCircle2 } from "lucide-react";
+import { ArrowRight, MapPin, CheckCircle2 } from "lucide-react";
 import { SITE, SERVICE_AREAS, SECONDARY_AREAS } from "@/lib/site";
 import { Section, SectionHeading } from "@/components/ui/Section";
 import { Reveal } from "@/components/ui/Reveal";
@@ -40,9 +40,6 @@ export default function ServiceAreasPage() {
               <Link href="/quote" className="btn-primary">
                 Get a Free Quote <ArrowRight className="h-4 w-4" />
               </Link>
-              <a href={SITE.phoneHref} className="btn-outline">
-                <Phone className="h-4 w-4 text-copper-700" /> {SITE.phone}
-              </a>
             </div>
           </Reveal>
           <Reveal delay={0.12}>
