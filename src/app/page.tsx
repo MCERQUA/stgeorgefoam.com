@@ -77,7 +77,7 @@ export default function HomePage() {
               <Sun className="h-4 w-4" /> Washington County&apos;s Full-Service Spray Foam Company
             </span>
             <h1 className="mt-5 text-[clamp(2.6rem,6vw,4.4rem)] font-bold leading-[1.04] text-white">
-              Homes. Shops. <span className="text-copper-600">Jobs done right.</span>
+              Homes. Shops. <span className="text-copper-600">Spray foam.</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/85">
               Residential and commercial spray foam insulation, new installs and
@@ -93,7 +93,7 @@ export default function HomePage() {
             </div>
             <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-white/80">
               <span className="flex items-center gap-2"><CheckCircle2 className="h-4 w-4 text-copper-600" /> Free assessments</span>
-              <span className="flex items-center gap-2"><CheckCircle2 className="h-4 w-4 text-copper-600" /> Local &amp; licensed</span>
+              <span className="flex items-center gap-2"><CheckCircle2 className="h-4 w-4 text-copper-600" /> Local crew</span>
               <span className="flex items-center gap-2"><CheckCircle2 className="h-4 w-4 text-copper-600" /> Residential &amp; commercial</span>
             </div>
           </Reveal>

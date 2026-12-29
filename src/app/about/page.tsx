@@ -11,7 +11,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 export const metadata: Metadata = {
   title: "About Us — Washington County's Full-Service Spray Foam Company",
   description:
-    "St. George Foam is Washington County's full-service spray foam company — residential and commercial, new installs and correction of failed prior work. Never fiberglass, never blown-in, just spray foam done right.",
+    "St. George Foam is Washington County's full-service spray foam company — residential and commercial, new installs and correction of failed prior work. Never fiberglass, never blown-in, just spray foam.",
   alternates: { canonical: "/about" },
 };
 
