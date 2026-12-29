@@ -66,7 +66,7 @@ export default function AboutPage() {
                 Foam to close that gap: one crew for new spray foam installs and one crew for
                 correcting failed prior work, residential or commercial, under the same roof. No
                 fiberglass batts, no blown-in cellulose — spray foam is the only material we
-                install, applied correctly, every time.
+                install.
               </p>
             </div>
           </Reveal>

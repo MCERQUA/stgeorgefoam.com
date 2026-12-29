@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import {
-  ArrowRight, Sun, CheckCircle2, Star, ShieldCheck, Gauge,
+  ArrowRight, Sun, CheckCircle2, ShieldCheck, Gauge,
   ClipboardCheck, Wrench, BadgeCheck, MapPin,
 } from "lucide-react";
 import { SITE, STATS, SERVICE_AREAS } from "@/lib/site";
@@ -68,7 +68,7 @@ export default function HomePage() {
       {/* ============ HERO ============ */}
       <section className="relative min-h-[92vh] flex items-center overflow-hidden">
         <Image src="/images/hero-insulation.jpg" alt="Technician spray-applying closed-cell spray foam insulation into an attic roof deck in St. George, Utah" fill priority className="object-cover" />
-        <div className="absolute inset-0 bg-gradient-to-r from-charcoal-800/92 via-charcoal-800/75 to-charcoal-800/55" />
+        <div className="absolute inset-0 bg-gradient-to-r from-charcoal-800/90 via-charcoal-800/75 to-charcoal-800/55" />
         <div className="absolute inset-0 bg-gradient-to-t from-charcoal-800/70 via-transparent to-transparent" />
 
         <div className="container-x relative z-10 grid gap-12 pt-28 pb-20 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
@@ -100,10 +100,7 @@ export default function HomePage() {
 
           <Reveal delay={0.15}>
             <div className="rounded-3xl border border-white/15 bg-white/95 p-7 shadow-lift backdrop-blur lg:ml-auto lg:max-w-sm">
-              <div className="flex items-center gap-1 text-copper-700">
-                {[...Array(5)].map((_, i) => <Star key={i} className="h-4 w-4 fill-current" />)}
-              </div>
-              <h3 className="mt-4 text-xl font-bold text-ink">A cooler property, lower energy bills</h3>
+              <h3 className="text-xl font-bold text-ink">A cooler property, lower energy bills</h3>
               <p className="mt-3 text-sm leading-relaxed text-slatey">
                 Tell us about your project — a hot upstairs by 4pm, a metal shop
                 that sweats in the morning, a job another crew left unfinished

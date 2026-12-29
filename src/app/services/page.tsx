@@ -29,8 +29,7 @@ export default function ServicesIndexPage() {
             </h1>
             <p className="mt-5 text-lg leading-relaxed text-slatey">
               We&apos;re not a general insulation company that also happens to offer spray foam —
-              spray foam is the only thing we install, which is why we do it better than anyone
-              else in Washington County. But we don&apos;t narrow the scope to match: residential
+              spray foam is the only thing we install. But we don&apos;t narrow the scope to match: residential
               and commercial, new construction and correction of prior spray foam work, all under
               one crew. Whether it&apos;s a 130°F+ attic pushing your AC into overdrive, an
               uninsulated crawl space, a metal-building shell, or a new build to St. George&apos;s

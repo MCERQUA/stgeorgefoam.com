@@ -25,7 +25,7 @@ export function Header() {
         "fixed inset-x-0 top-0 z-50 transition-all duration-300",
         scrolled
           ? "bg-sand/90 backdrop-blur-xl border-b border-stone-200 shadow-sm"
-          : "bg-transparent border-b border-transparent"
+          : "bg-sand/90 border-b border-transparent"
       )}
     >
       <div className="container-x flex h-[70px] items-center justify-between">

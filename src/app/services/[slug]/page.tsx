@@ -186,7 +186,7 @@ export default async function ServicePage({ params }: PageProps) {
         <div className="mx-auto max-w-4xl">
           <Reveal>
             <h2 className="text-[clamp(1.5rem,2.6vw,2.1rem)] font-bold leading-tight text-ink">
-              {s.navTitle} done right, by a local Washington County crew
+              {s.navTitle} in Washington County
             </h2>
             <div className="mt-5 space-y-4 text-slatey">
               <p>
@@ -226,7 +226,7 @@ export default async function ServicePage({ params }: PageProps) {
             <div className="mt-8 grid gap-4 sm:grid-cols-3">
               {[
                 { n: "1", t: "Free assessment", d: "We evaluate your home and give you a clear, itemized quote." },
-                { n: "2", t: "Expert install", d: `We prep, air seal, and install your ${s.navTitle.toLowerCase()} to spec — clean and on schedule.` },
+                { n: "2", t: "Installation", d: `We prep, air seal, and install your ${s.navTitle.toLowerCase()} to spec — clean and on schedule.` },
                 { n: "3", t: "Savings you can feel", d: "A cooler home, lower AC bills, and honest advice about what your home needs." },
               ].map((step) => (
                 <div key={step.n} className="card p-6">
