@@ -73,11 +73,11 @@ export default function HomePage() {
 
         <div className="container-x relative z-10 grid gap-12 pt-28 pb-20 lg:grid-cols-[1.15fr_0.85fr] lg:items-center">
           <Reveal>
-            <span className="eyebrow !text-copper-600">
+            <span className="eyebrow !text-[#FEE6DA] lg:!text-[#FAC0A6]">
               <Sun className="h-4 w-4" /> Washington County&apos;s Full-Service Spray Foam Company
             </span>
             <h1 className="mt-5 text-[clamp(2.6rem,6vw,4.4rem)] font-bold leading-[1.04] text-white">
-              Homes. Shops. <span className="text-copper-600">Spray foam.</span>
+              Homes. Shops. <span className="text-[#F7B192]">Spray foam.</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/85">
               Residential and commercial spray foam insulation, new installs and
